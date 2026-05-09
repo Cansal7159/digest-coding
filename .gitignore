@@ -1,0 +1,33 @@
+# Environment and secrets
+.env
+
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+wheels/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Generated outputs
+output/
+exports/
+PROJECT_CODE_EXPORT.md
+PROJECT_USEFUL_CODE_EXPORT_ZH.md
+answer/
+
+# Local tooling
+.codex
+
+# OS files
+.DS_Store
