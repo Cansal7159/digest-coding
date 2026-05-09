@@ -47,18 +47,18 @@ export function MainLayout({
   onNarrationEnded,
 }: MainLayoutProps) {
   return (
-    <div className="flex h-screen flex-col overflow-hidden bg-bg-dark text-white">
-      <header className="flex h-14 items-center justify-between border-b border-white/8 px-5">
+    <div className="flex h-screen flex-col overflow-hidden bg-bg-dark text-[#2e241a]">
+      <header className="flex h-16 items-center justify-between border-b border-[#d8ccb9] px-5">
         <div className="flex items-center gap-4">
           <div className="text-gradient text-xl font-semibold tracking-[-0.05em]">
             CodeDigest
           </div>
-          <div className="hidden h-5 w-px bg-white/8 md:block" />
+          <div className="hidden h-5 w-px bg-[#dbcdb8] md:block" />
           <div className="min-w-0">
-            <div className="truncate text-sm font-medium text-white/88">
+            <div className="truncate text-sm font-medium text-[#3f3123]">
               {projectData.project_name}
             </div>
-            <div className="text-xs text-white/38">
+            <div className="text-xs text-[#877661]">
               {projectData.nodes.length} files digested
             </div>
           </div>
@@ -83,7 +83,7 @@ export function MainLayout({
             initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
-            className="mx-5 mt-4 rounded-2xl border border-rose-400/20 bg-rose-400/10 px-4 py-3 text-sm text-rose-100"
+            className="mx-5 mt-4 rounded-2xl border border-rose-300/45 bg-rose-100/70 px-4 py-3 text-sm text-rose-900"
           >
             {error}
           </motion.div>

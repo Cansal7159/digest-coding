@@ -140,12 +140,12 @@ export function AudioPlayer({
         type="button"
         onClick={togglePlayback}
         disabled={!src}
-        className="flex h-11 w-11 items-center justify-center rounded-full bg-[linear-gradient(135deg,#7c3aed,#3b82f6)] text-lg font-semibold text-white shadow-[0_12px_30px_rgba(59,130,246,0.35)] transition disabled:cursor-not-allowed disabled:opacity-40"
+        className="flex h-11 w-11 items-center justify-center rounded-full bg-[linear-gradient(135deg,#bd8540,#d8b06d)] text-lg font-semibold text-[#2f2317] shadow-[0_12px_30px_rgba(174,132,72,0.18)] transition disabled:cursor-not-allowed disabled:opacity-40"
       >
         {isPlaying ? '❚❚' : '▶'}
       </motion.button>
       <div className="min-w-0 flex-1">
-        <div className="mb-2 flex items-center justify-between text-[11px] uppercase tracking-[0.24em] text-white/45">
+        <div className="mb-2 flex items-center justify-between text-[11px] uppercase tracking-[0.24em] text-[#8f7b64]">
           <span>{label}</span>
           <span>
             {formatTime(currentTime)} / {formatTime(duration)}
@@ -156,10 +156,10 @@ export function AudioPlayer({
           type="button"
           onClick={seekAudio}
           disabled={!src}
-          className="relative h-2.5 w-full overflow-hidden rounded-full bg-white/8 disabled:cursor-not-allowed"
+          className="relative h-2.5 w-full overflow-hidden rounded-full bg-[#eadfcd] disabled:cursor-not-allowed"
         >
           <motion.span
-            className="absolute inset-y-0 left-0 rounded-full bg-[linear-gradient(90deg,#7c3aed,#3b82f6)]"
+            className="absolute inset-y-0 left-0 rounded-full bg-[linear-gradient(90deg,#bd8540,#d8b06d)]"
             animate={{ width: `${progress}%` }}
             transition={{ type: 'spring', stiffness: 120, damping: 22 }}
           />

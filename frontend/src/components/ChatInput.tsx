@@ -48,7 +48,7 @@ export function ChatInput({
           placeholder={
             disabled ? 'Select a file to ask about it...' : 'Ask about this code'
           }
-          className="h-12 flex-1 rounded-2xl border border-white/8 bg-[#11111a] px-4 text-sm text-white outline-none transition placeholder:text-white/30 focus:border-white/20 disabled:cursor-not-allowed disabled:opacity-60"
+          className="h-12 flex-1 rounded-2xl border border-[#d9cdbb] bg-[#f7f0e4] px-4 text-sm text-[#34281c] outline-none transition placeholder:text-[#a39480] focus:border-[#c69048] focus:bg-[#fbf6ee] disabled:cursor-not-allowed disabled:opacity-60"
         />
         <motion.button
           whileHover={{ scale: disabled || isLoading ? 1 : 1.03 }}
@@ -56,11 +56,11 @@ export function ChatInput({
           type="button"
           disabled={disabled || isLoading}
           onClick={submitQuestion}
-          className="inline-flex h-12 items-center justify-center rounded-2xl bg-[linear-gradient(135deg,#7c3aed,#3b82f6)] px-4 text-sm font-semibold text-white shadow-[0_16px_32px_rgba(59,130,246,0.25)] transition disabled:cursor-not-allowed disabled:opacity-50"
+          className="inline-flex h-12 items-center justify-center rounded-2xl bg-[linear-gradient(135deg,#bd8540,#d8b06d)] px-4 text-sm font-semibold text-[#2f2317] shadow-[0_16px_32px_rgba(174,132,72,0.18)] transition disabled:cursor-not-allowed disabled:opacity-50"
         >
           {isLoading ? (
             <span className="flex items-center gap-2">
-              <span className="h-4 w-4 animate-spin rounded-full border-2 border-white/20 border-t-white" />
+              <span className="h-4 w-4 animate-spin rounded-full border-2 border-[#8d724e]/20 border-t-[#6a4c28]" />
               Asking...
             </span>
           ) : (

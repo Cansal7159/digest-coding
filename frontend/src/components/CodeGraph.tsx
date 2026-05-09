@@ -28,11 +28,11 @@ const nodeTheme: Record<
   DigestNodeType,
   { color: string; icon: string; label: string }
 > = {
-  entry: { color: '#7c3aed', icon: '📄', label: 'entry' },
-  module: { color: '#3b82f6', icon: '📦', label: 'module' },
-  util: { color: '#6b7280', icon: '🔧', label: 'util' },
-  config: { color: '#10b981', icon: '⚙️', label: 'config' },
-  test: { color: '#f59e0b', icon: '🧪', label: 'test' },
+  entry: { color: '#ba7c37', icon: '📄', label: 'entry' },
+  module: { color: '#9e6640', icon: '📦', label: 'module' },
+  util: { color: '#8d7760', icon: '🔧', label: 'util' },
+  config: { color: '#7d8b62', icon: '⚙️', label: 'config' },
+  test: { color: '#c39a55', icon: '🧪', label: 'test' },
 }
 
 interface FileNodeData extends Record<string, unknown> {
@@ -54,7 +54,7 @@ function FileNode({ data }: NodeProps<FlowNode<FileNodeData>>) {
           `0 0 0 0 ${theme.color}00`,
         ],
       }
-    : { scale: 1, boxShadow: '0 20px 50px rgba(0, 0, 0, 0.24)' }
+    : { scale: 1, boxShadow: '0 18px 40px rgba(143, 112, 73, 0.12)' }
 
   return (
     <motion.div
@@ -69,31 +69,31 @@ function FileNode({ data }: NodeProps<FlowNode<FileNodeData>>) {
       <Handle
         type="target"
         position={Position.Top}
-        className="!h-2 !w-2 !border-0 !bg-white/25"
+        className="!h-2 !w-2 !border-0 !bg-[#c7b79d]"
       />
       <div
-        className="rounded-2xl border bg-bg-card/95 px-4 py-3 backdrop-blur-xl"
+        className="rounded-2xl border bg-[#fcf7ef]/95 px-4 py-3 backdrop-blur-xl"
         style={{
           borderColor: data.isSelected ? `${theme.color}dd` : `${theme.color}55`,
           boxShadow: data.isSelected
-            ? `0 0 0 1px ${theme.color}aa, 0 0 35px ${theme.color}25`
-            : '0 20px 50px rgba(0, 0, 0, 0.24)',
+            ? `0 0 0 1px ${theme.color}aa, 0 0 30px ${theme.color}20`
+            : '0 18px 40px rgba(143, 112, 73, 0.12)',
         }}
       >
         <div className="mb-2 flex items-center gap-2">
           <span className="text-sm">{theme.icon}</span>
-          <span className="truncate text-sm font-semibold text-white/92">
+          <span className="truncate text-sm font-semibold text-[#34281c]">
             {data.label}
           </span>
         </div>
-        <div className="truncate font-mono text-[11px] text-white/40">
+        <div className="truncate font-mono text-[11px] text-[#8a7a66]">
           {data.path}
         </div>
       </div>
       <Handle
         type="source"
         position={Position.Bottom}
-        className="!h-2 !w-2 !border-0 !bg-white/25"
+        className="!h-2 !w-2 !border-0 !bg-[#c7b79d]"
       />
     </motion.div>
   )
@@ -156,10 +156,10 @@ function buildFlowEdges(edges: DigestEdge[]): FlowEdge[] {
       type: MarkerType.ArrowClosed,
       width: 18,
       height: 18,
-      color: 'rgba(255, 255, 255, 0.32)',
+      color: 'rgba(121, 94, 62, 0.35)',
     },
     style: {
-      stroke: 'rgba(255, 255, 255, 0.18)',
+      stroke: 'rgba(121, 94, 62, 0.22)',
       strokeWidth: 1.3,
     },
   }))
@@ -189,16 +189,16 @@ export function CodeGraph({
       className="surface-card h-full overflow-hidden"
     >
       <div className="flex h-full flex-col">
-        <div className="flex items-center justify-between border-b border-white/8 px-4 py-3">
+        <div className="flex items-center justify-between border-b border-[#ded1bf] px-4 py-3">
           <div>
-            <div className="text-sm font-semibold text-white/90">
+            <div className="text-sm font-semibold text-[#3d2f22]">
               Project structure
             </div>
-            <div className="text-xs text-white/40">
+            <div className="text-xs text-[#867561]">
               Navigate imports and follow the digest path.
             </div>
           </div>
-          <div className="rounded-full border border-white/8 bg-white/[0.03] px-3 py-1 text-[11px] uppercase tracking-[0.24em] text-white/45">
+          <div className="rounded-full border border-[#ddcfba] bg-[#f7efe2] px-3 py-1 text-[11px] uppercase tracking-[0.24em] text-[#856f56]">
             {nodes.length} files
           </div>
         </div>
@@ -221,11 +221,11 @@ export function CodeGraph({
               variant={BackgroundVariant.Dots}
               gap={24}
               size={1.1}
-              color="rgba(255,255,255,0.08)"
+              color="rgba(121,94,62,0.12)"
             />
             <Controls
               showInteractive={false}
-              className="!border !border-white/8 !bg-[#101019] !shadow-none"
+              className="!border !border-[#ddcfba] !bg-[#f7efdf] !shadow-none"
             />
           </ReactFlow>
         </div>

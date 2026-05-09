@@ -18,7 +18,7 @@
 
 CodeDigest turns an unfamiliar repository into a guided learning surface. Given a local project path, it scans the codebase, builds a lightweight dependency graph, generates Chinese explanations for each file, creates narration audio, and presents everything in an interactive frontend with guided tour and follow-up questions.
 
-Instead of reading a large project file by file from scratch, you get a visual map, summarized context, narrated walkthrough, and a place to keep asking "why does this part exist?" until the structure becomes clear.
+Instead of reading a large project file by file from scratch, you get a visual map, summarized context, narrated walkthrough, and a place to keep asking "why does this part exist?" until the structure becomes clear. The current UI uses a warm editorial palette inspired by modern AI product landing pages, shifting the experience away from a terminal-style dark dashboard and toward a calmer reading surface.
 
 ## Highlights
 
@@ -29,6 +29,7 @@ Instead of reading a large project file by file from scratch, you get a visual m
 - TTS narration for explanations and summary
 - Interactive frontend with graph view, source panel, audio player, and contextual Q&A
 - Digest Tour mode for walking through the repository step by step
+- Warm, Claude-inspired visual treatment for a softer reading and exploration flow
 
 ## How It Works
 

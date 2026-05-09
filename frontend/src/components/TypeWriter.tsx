@@ -48,7 +48,7 @@ export function TypeWriter({
   return (
     <p className={className}>
       {text.slice(0, visibleLength)}
-      <span className="ml-0.5 inline-block h-4 w-px animate-pulse bg-white/70 align-middle" />
+      <span className="ml-0.5 inline-block h-4 w-px animate-pulse bg-[#8b6f48] align-middle" />
     </p>
   )
 }

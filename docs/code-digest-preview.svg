@@ -1,35 +1,41 @@
 <svg width="864" height="460" viewBox="0 0 864 460" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="titleGradient" x1="260" y1="100" x2="607" y2="160" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#9B5CFF"/>
-      <stop offset="1" stop-color="#4F7DFF"/>
+    <linearGradient id="titleGradient" x1="258" y1="106" x2="610" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8D5925"/>
+      <stop offset="0.55" stop-color="#C68B39"/>
+      <stop offset="1" stop-color="#E0B86A"/>
     </linearGradient>
-    <linearGradient id="buttonGradient" x1="55" y1="355" x2="810" y2="355" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#6E37D2"/>
-      <stop offset="1" stop-color="#3A6BC4"/>
+    <linearGradient id="buttonGradient" x1="55" y1="384" x2="810" y2="384" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BD8540"/>
+      <stop offset="1" stop-color="#D8B06D"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(432 420) rotate(90) scale(120 420)">
-      <stop stop-color="#183C7C" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#183C7C" stop-opacity="0"/>
+    <radialGradient id="bgGlowTop" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(430 40) rotate(90) scale(150 420)">
+      <stop stop-color="#E7C98D" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#E7C98D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBottom" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 420) rotate(180) scale(210 150)">
+      <stop stop-color="#D9B06B" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#D9B06B" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <rect width="864" height="460" rx="24" fill="#0D0B14"/>
-  <rect x="10" y="8" width="844" height="452" rx="28" fill="#171320" stroke="#3C334B"/>
-  <rect x="10" y="8" width="844" height="452" rx="28" fill="url(#glow)"/>
+  <rect width="864" height="460" rx="24" fill="#F4EFE6"/>
+  <rect x="10" y="8" width="844" height="452" rx="28" fill="#FCF7EF" stroke="#D4C7B4"/>
+  <rect x="10" y="8" width="844" height="452" rx="28" fill="url(#bgGlowTop)"/>
+  <rect x="10" y="8" width="844" height="452" rx="28" fill="url(#bgGlowBottom)"/>
 
-  <rect x="256" y="53" width="353" height="27" rx="13.5" fill="#2A2434" stroke="#4A4158"/>
-  <text x="432.5" y="70" text-anchor="middle" fill="#B3A9C1" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="5">AI CODE UNDERSTANDING STUDIO</text>
+  <rect x="257" y="53" width="350" height="28" rx="14" fill="#F6EEDF" stroke="#DDD0BC"/>
+  <text x="432" y="71" text-anchor="middle" fill="#8A7A67" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="5">AI CODE UNDERSTANDING STUDIO</text>
 
   <text x="432" y="155" text-anchor="middle" fill="url(#titleGradient)" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="700">CodeDigest</text>
-  <text x="432" y="194" text-anchor="middle" fill="#8E8899" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600">You vibed it. Now digest it.</text>
+  <text x="432" y="194" text-anchor="middle" fill="#7A6C5A" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600">You vibed it. Now digest it.</text>
 
-  <text x="55" y="261" fill="#A6A0B0" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600">Project path</text>
+  <text x="55" y="261" fill="#6F614F" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600">Project path</text>
 
-  <rect x="55" y="275" width="755" height="61" rx="18" fill="#1B1830" stroke="#2E2940"/>
-  <text x="80" y="314" fill="#AAA7B1" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600">/home/justin/workspace/digest_coding</text>
+  <rect x="55" y="275" width="755" height="61" rx="18" fill="#F7F0E4" stroke="#D9CDBB"/>
+  <text x="80" y="314" fill="#615444" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600">/home/justin/workspace/digest_coding</text>
 
   <rect x="55" y="355" width="755" height="59" rx="18" fill="url(#buttonGradient)"/>
-  <circle cx="340" cy="384" r="10.5" stroke="#A9A7B0" stroke-width="2"/>
-  <text x="365" y="391" fill="#ABA8B0" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">Analyzing project...</text>
+  <circle cx="340" cy="384" r="10.5" stroke="#7C6342" stroke-width="2"/>
+  <text x="365" y="391" fill="#2F2317" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">Analyzing project...</text>
 </svg>
